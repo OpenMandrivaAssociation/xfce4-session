@@ -6,7 +6,7 @@
 
 Summary:	Xfce Session Manager
 Name:		xfce4-session
-Version:	4.20.4
+Version:	4.20.5
 Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
